@@ -1,5 +1,6 @@
 {
   "name": "trello-tools",
+  "description": "Read-only Trello access for Claude Code — cards, lists, and boards as Markdown context.",
   "owner": {
     "name": "Jessie Ignacio",
     "email": "jessieignacio913@gmail.com"
