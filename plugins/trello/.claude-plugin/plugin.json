@@ -1,0 +1,10 @@
+{
+  "name": "trello",
+  "version": "0.1.0",
+  "description": "Fetch Trello card, list, and board content as clean Markdown context for Claude Code.",
+  "author": {
+    "name": "Jessie Ignacio",
+    "email": "jessieignacio913@gmail.com"
+  },
+  "keywords": ["trello", "project-management", "cards", "context", "productivity"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "trello-claude-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code plugin for reading Trello cards, lists, and boards as Markdown context.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jesign/trello-claude-plugin"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

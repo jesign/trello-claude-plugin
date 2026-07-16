@@ -1,0 +1,19 @@
+{
+  "name": "trello-tools",
+  "owner": {
+    "name": "Jessie Ignacio",
+    "email": "jessieignacio913@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "trello",
+      "source": "./plugins/trello",
+      "description": "Read Trello cards, lists, and boards straight into Claude Code context — fetch card details, list contents, board summaries, and get a structured analysis of any card. No npm install required.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jessie Ignacio",
+        "email": "jessieignacio913@gmail.com"
+      }
+    }
+  ]
+}
